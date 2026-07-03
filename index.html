@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Department Confidential Scam Leak 🚨</title>
+    <style>
+        /* High-Level Comic Styling - Completely Safe for GitHub Upload */
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
+        
+        body { 
+            background: linear-gradient(45deg, #ff0055, #00ffff, #ffcc00, #ff00ff);
+            background-size: 600% 600%;
+            animation: ultimateChaosBg 4s ease infinite;
+            font-family: 'Arial Black', Impact, sans-serif; 
+            color: #fff; 
+            text-align: center;
+            overflow: hidden;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes ultimateChaosBg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            background: #000000;
+            color: #fff;
+            border: 8px solid #39ff14; /* Neon Green Border */
+            padding: 35px;
+            border-radius: 30px;
+            max-width: 500px;
+            width: 92%;
+            box-shadow: 0px 0px 30px #39ff14;
+            position: relative;
+            animation: bounceCard 0.8s infinite alternate;
+        }
+
+        @keyframes bounceCard {
+            0% { transform: translateY(0) scale(1); }
+            100% { transform: translateY(-5px) scale(1.01); }
+        }
+
+        .heading { font-size: 26px; color: #39ff14; margin-bottom: 20px; text-shadow: 3px 3px #ff0055; text-transform: uppercase; }
+        .text-content { font-size: 18px; margin-bottom: 25px; line-height: 1.5; font-weight: 200; color: #ffff00; }
+        
+        .btn-comical { 
+            background: #ff0055; 
+            color: white;
+            border: 4px solid #fff; 
+            padding: 14px 28px; 
+            font-size: 15px; 
+            font-weight: bold;
+            cursor: pointer; 
+            box-shadow: 5px 5px 0px #39ff14; 
+            margin: 10px; 
+            display: inline-block;
+            text-transform: uppercase;
+            border-radius: 10px;
+        }
+        .btn-comical:hover { background: #39ff14; color: black; box-shadow: 5px 5px 0px #ff0055; }
+        
+        /* The Annoying Running Button */
+        .btn-run { position: absolute; background: #ff3333; color: white; z-index: 9999; }
+
+        .scene { display: none; }
+        .scene.active { display: block; }
+
+        .marquee-alert { background: #ffff00; color: #000; padding: 6px; font-size: 13px; font-weight: bold; margin-bottom: 20px; text-transform: uppercase; }
+        
+        /* Funny Floating Giant Emoji Emitters */
+        .emoji-bg { position: absolute; font-size: 100px; opacity: 0.15; animation: spinMe 4s linear infinite; z-index: -1; }
+        @keyframes spinMe { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="emoji-bg" style="top: -20px; left: -20px;">🍑</div>
+        <div class="emoji-bg" style="bottom: -20px; right: -20px;">🍆</div>
+        
+        <div class="marquee-alert">🚨 WARNING: INTERNAL HR SCAM DETECTED 🚨</div>
+
+        <div class="scene active" id="p0">
+            <div class="heading">🤪 WELCOME GOSSIP QUEENS</div>
+            <p class="text-content">Yeh link hamari pyaari HR girls ke liye hai jo pure din 'Resumes' short-list karne ke naam par sirf <b>Cute Ladko ke photos</b> dekhti hain! Sach bolna, varna manager ko screenshot chala jayega!</p>
+            <button class="btn-comical" onclick="navigate(1)">Enter HR Secret Cave 🤫</button>
+        </div>
+
+        <div class="scene" id="p1">
+            <div class="heading">🍆 THE APPRAISAL SCAM</div>
+            <p class="text-content">Jab employees tumse 20% hike maangne aate hain, toh tum piche baith kar unhe <b>"Baaba ji ka Thullu"</b> dene ka plan banati ho na? <br><br> Kya tum sach me unki mehnat dekhkar hasti ho?</p>
+            <button class="btn-comical" onclick="navigate(2)">Haan, Hum toh corporate scammers hain! 💸</button>
+            <button class="btn-comical btn-run" id="escapeBtn" onmouseover="dodge()" onclick="dodge()">Nahi re, hum bhot bhole hain!</button>
+        </div>
+
+        <div class="scene" id="p2">
+            <div class="heading">🎨 DIWALI RANGOLI CRITERIA</div>
+            <p class="text-content">Suna hai hamari HR team me promotions kaam dekh kar nahi... balki Diwali par sabse zyada <b>"Tedi-Medi" Rangoli</b> banane par milta hai? <br><br> Aur jo ladkiyan kaam karti hain, unhe Sirf 🍆 milta hai?</p>
+            <button class="btn-comical" style="background:#00ffff; color:#000;" onclick="annoyLoop()">Next jao, Varna HR Policy laga dungi!</button>
+        </div>
+
+        <div class="scene" id="p3">
+            <div class="heading">🤡 THE ULTIMATE CONFESSION</div>
+            <p class="text-content">Chalo, poore department ke saamne aakhiri baar sach sach accept karo ki tum sab office me sirf gossip karne aur free ki coffee pine aati ho!</p>
+            <button class="btn-comical" id="magicYesBtn" onmouseover="changeYesText()" onclick="navigate(4)">I ACCEPT, MAIN EXCEL MEIN ZERO HOON</button>
+        </div>
+
+        <div class="scene" id="p4">
+            <div class="heading">🏆 QUEEN OF DRAMA & EXTRAVAGANZA</div>
+            <p class="text-content">Congratulations! Tumne successfully accept kiya hai ki tum office ki sabse badi Drama Queen ho. <br><br> Ab bohot nautanki ho gayi, jaakar logon ke job offers release karo, varna HR Manager ko tumhara yeh group chat leak ho jayega! 😂🤫🍑</p>
+            <button class="btn-comical" style="background:#39ff14; color:#000;" onclick="restartPrank()">Dubara Panga Lena Hai?</button>
+        </div>
+    </div>
+
+    <script>
+        function navigate(index) {
+            var scenes = document.querySelectorAll('.scene');
+            for (var i = 0; i < scenes.length; i++) {
+                scenes[i].classList.remove('active');
+            }
+            document.getElementById('p' + index).classList.add('active');
+        }
+
+        // Extremely Aggressive Runaway Button logic
+        function dodge() {
+            var b = document.getElementById('escapeBtn');
+            var x = Math.random() * (window.innerWidth - 160);
+            var y = Math.random() * (window.innerHeight - 80);
+            b.style.left = x + 'px';
+            b.style.top = y + 'px';
+        }
+
+        // Highly Irritating Double Trap Alert loop
+        function annoyLoop() {
+            alert("⚠️ WARNING: HR system is trying to track your orientation...");
+            alert("Kya tum sach me gossip karte waqt pakdi gayi ho?");
+            alert("Pakka na? Jethalal bhi tumhari harqaton par hass raha hai 🤡");
+            alert("Ab chalo chup-chaap apna muh band rakho aur agle page par jao!");
+            navigate(3);
+        }
+
+        // Ghost Mode text modification triggers on hover
+        function changeYesText() {
+            var yesBtn = document.getElementById('magicYesBtn');
+            yesBtn.innerHTML = "MAIN HR MEIN SIRF CHAI PINE AATI HOON ☕🤡";
+            yesBtn.style.background = "#ffff00";
+            yesBtn.style.color = "#000";
+        }
+
+        function restartPrank() {
+            var b = document.getElementById('escapeBtn');
+            b.style.position = 'absolute'; b.style.left = 'auto'; b.style.top = 'auto';
+            var yesBtn = document.getElementById('magicYesBtn');
+            yesBtn.innerHTML = "I ACCEPT, MAIN EXCEL MEIN ZERO HOON"; yesBtn.style.background = "#ff0055"; yesBtn.style.color = "white";
+            navigate(0);
+        }
+    </script>
+</body>
+</html>
